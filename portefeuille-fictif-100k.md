@@ -1,6 +1,6 @@
 # ORD — Portefeuille fictif
 
-**28/11/2026 · 9 h Paris · ACTUALISE_CLOTURE** — Cours du 27/11 : US 13 h EST, CW8 Paris 17 h 30 CET (fournisseur). BCE 27/11 : 1 EUR = 1,0957 USD. Marchés fermés samedi.
+**29/11/2026 · 9 h Paris · ACTUALISE_CLOTURE** — Cours du 27/11 : US 13 h EST, CW8 Paris 17 h 30 CET (fournisseur). BCE 27/11 : 1 EUR = 1,0957 USD. Marchés fermés dimanche ; dernière valorisation enregistrée du 27/11, aucun nouveau point de marché.
 
 ## Synthèse
 
@@ -54,4 +54,4 @@ Réservation indicative 570,50 € frais inclus ; cash non réservé 1 587,93 �
 
 ## Historique et audit
 
-[Matin 28/11](briefings/2026-11-28-matin.md) · [Après ouverture 27/11](briefings/2026-11-27.md) · [Matin 27/11](briefings/2026-11-27-matin.md) · [Ordres](registre/ordres.csv) · [Valorisations](registre/valorisations.csv) · [Mandat](AGENTS.md) · [Protocole](docs/PROTOCOLE.md)
+[Matin 29/11](briefings/2026-11-29-matin.md) · [Matin 28/11](briefings/2026-11-28-matin.md) · [Après ouverture 27/11](briefings/2026-11-27.md) · [Matin 27/11](briefings/2026-11-27-matin.md) · [Ordres](registre/ordres.csv) · [Valorisations](registre/valorisations.csv) · [Mandat](AGENTS.md) · [Protocole](docs/PROTOCOLE.md)
